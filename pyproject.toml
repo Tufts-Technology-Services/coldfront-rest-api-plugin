@@ -9,7 +9,7 @@ authors = [
 ]
 readme = "README.md"
 # 3.11: django-filter 26 needs it
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 # AGPL, as ColdFront is: parts are copied or adapted from ColdFront's own code
 license = "AGPL-3.0-or-later"
 license-files = ["LICENSE"]
@@ -61,7 +61,7 @@ addopts = "--strict-markers"
 [tool.ruff]
 line-length = 120
 indent-width = 4
-target-version = "py311"  # the oldest Python in requires-python
+target-version = "py312"  # the oldest Python in requires-python
 
 [tool.ruff.lint]
 select = ["E4", "E7", "E9", "F", "I", "S308", "S113"]
